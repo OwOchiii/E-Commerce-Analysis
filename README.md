@@ -38,3 +38,4 @@ python online_retail_analysis.py
 This will print out intermediate cleaning stats, show the top 10 countries in the terminal, and generate `top10_countries_revenue.png`.
 3. Alternatively, open `online_retail_analysis_1.ipynb` using Jupyter Notebook or JupyterLab to interact with the code step-by-step.
 
+Project link: https://roadmap.sh/projects/ecommerce-data-analysis
